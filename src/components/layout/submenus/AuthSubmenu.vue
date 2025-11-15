@@ -1,0 +1,123 @@
+<template>
+  <div class="submenu-list">
+    <!-- 즐겨찾기 항목들 -->
+    <div v-for="item in favoriteItems" :key="item.id" class="menu-item">
+      <button class="menu-button">
+        <div class="menu-info">
+          <span class="menu-title">{{ item.title }}</span>
+          <span class="menu-path">{{ item.path }}</span>
+        </div>
+      </button>
+      <button class="star-button" title="즐겨찾기 해제">
+        <Star :size="14" class="star-icon filled" />
+      </button>
+    </div>
+
+    <!-- 일반 메뉴 항목들 -->
+    <button 
+      v-for="item in menuItems" 
+      :key="item.id" 
+      class="simple-menu-button"
+    >
+      <span class="menu-title">{{ item.title }}</span>
+    </button>
+  </div>
+</template>
+
+<script setup>
+import { ref } from 'vue'
+import { Star } from 'lucide-vue-next'
+
+const favoriteItems = ref([
+  { id: 1, title: '기기 상태 모니터링', path: '모니터링 › 기기설정관리' },
+  { id: 2, title: '번호표 발급현황 관리', path: '영업점현황' },
+  { id: 3, title: '예약 정보 관리', path: '영업점현황' }
+])
+
+const menuItems = ref([
+  { id: 'auth-1', title: '순번기 송수신 내역' },
+  { id: 'auth-2', title: '발권/호출내역' },
+  { id: 'auth-3', title: 'ICS 송수신 내역' }
+])
+</script>
+
+<style scoped>
+.submenu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.15s ease;
+}
+
+.menu-item:hover {
+  background-color: #f3f4f6;
+}
+
+.menu-button {
+  flex: 1;
+  display: flex;
+  text-align: left;
+  color: var(--muted-foreground);
+}
+
+.menu-button:hover {
+  color: var(--foreground);
+}
+
+.menu-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.menu-title {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.menu-path {
+  font-size: 10px;
+  color: #9ca3af;
+}
+
+.star-button {
+  flex-shrink: 0;
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  transition: background-color 0.15s ease;
+}
+
+.star-button:hover {
+  background-color: #e5e7eb;
+}
+
+.star-icon {
+  color: #fbbf24;
+}
+
+.star-icon.filled {
+  fill: #fbbf24;
+}
+
+.simple-menu-button {
+  width: 100%;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  border-radius: 0.375rem;
+  transition: all 0.15s ease;
+}
+
+.simple-menu-button:hover {
+  background-color: #f3f4f6;
+  color: var(--foreground);
+}
+</style>

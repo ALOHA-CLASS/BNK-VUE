@@ -1,0 +1,76 @@
+:root {
+  /* Font */
+  --font-size: 16px;
+  --font-weight-medium: 600;
+  --font-weight-normal: 400;
+
+  /* Colors */
+  --background: #f8f9fa;
+  --foreground: #1a1a1a;
+  
+  --card: #fff;
+  --card-foreground: #1a1a1a;
+  
+  --popover: #fff;
+  --popover-foreground: #1a1a1a;
+  
+  --primary: #c8102e;
+  --primary-foreground: #fff;
+  
+  --secondary: #f5f5f7;
+  --secondary-foreground: #1a1a1a;
+  
+  --muted: #f5f5f7;
+  --muted-foreground: #6b7280;
+  
+  --accent: #f5f5f7;
+  --accent-foreground: #1a1a1a;
+  
+  --destructive: #dc2626;
+  --destructive-foreground: #fff;
+  
+  --border: #e5e7eb;
+  --input: transparent;
+  --input-background: #fff;
+  --switch-background: #d1d5db;
+  --ring: #c8102e;
+  
+  /* Chart Colors */
+  --chart-1: #c8102e;
+  --chart-2: #06c;
+  --chart-3: #10b981;
+  --chart-4: #f59e0b;
+  --chart-5: #8b5cf6;
+  
+  /* Border Radius */
+  --radius: 0.5rem;
+  
+  /* Sidebar */
+  --sidebar: #fff;
+  --sidebar-foreground: #1a1a1a;
+  --sidebar-primary: #c8102e;
+  --sidebar-primary-foreground: #fff;
+  --sidebar-accent: #f5f5f7;
+  --sidebar-accent-foreground: #1a1a1a;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: #c8102e;
+
+  /* Menu Colors */
+  --menu-home-text: #c8102e;
+  --menu-home-bg: #fef2f2;
+  
+  --menu-favorite-text: #d97706;
+  --menu-favorite-bg: #fffbeb;
+  
+  --menu-monitor-text: #2563eb;
+  --menu-monitor-bg: #eff6ff;
+  
+  --menu-consult-text: #16a34a;
+  --menu-consult-bg: #f0fdf4;
+  
+  --menu-auth-text: #9333ea;
+  --menu-auth-bg: #faf5ff;
+  
+  --menu-system-text: #6b7280;
+  --menu-system-bg: #f9fafb;
+}
